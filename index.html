@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Главная страница</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<!--Подключаем шрифты Google-->
+  <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Для текста УТП -->
+  <link href="https://fonts.googleapis.com/css2?family=Podkova:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!--стили -->
+  <link rel="stylesheet" href="styles/styles.css">
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+  <title>Слайдер</title>
+  <link rel="stylesheet" href="styles/styles.css">
+
+</head>
+<body>
+<section class="hero-section">
+    
+
+  <!-- Overlay-прямоугольник -->
+  <div class="hero-overlay">
+    
+    <!-- Левая часть: кнопка "О проекте" -->
+    <div class="overlay-left d-flex align-items-center">
+      <div class="dropdown">
+        <button class="btn btn-outline-light dropdown-toggle" data-bs-toggle="dropdown">
+          О проекте
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#location">Расположение</a></li>
+          <li><a class="dropdown-item" href="#advantages">Преимущества</a></li>
+          <li><a class="dropdown-item" href="#infrastructure">Инфраструктура</a></li>
+          <li><a class="dropdown-item" href="#gallery">Галерея</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Центр: логотип -->
+    <div class="logo">
+      <img src="images/logo.png" alt="Логотип" class="logo-img">
+    </div>
+
+    <!-- кнопка "Получить консультацию" -->
+    <div class="overlay-right d-flex align-items-center">
+      <button class="btn btn-primary consult-btn">Получить консультацию</button>
+    </div>
+
+  </div>
+
+  <!-- Текст УТП -->
+  <div class="hero-text container">
+    <h1 class="hero-title">РЕЗИДЕНЦИИ В ЦЕНТРЕ МОСКВЫ</h1>
+  </div>
+
+</section>
+<!--ВТОРОЙ ФРЕЙМ-->
+<section class="frame2-section">
+  <div class="container">
+
+    <!-- ВЕРХНИЙ РЯД -->
+    <div class="row align-items-center mb-5">
+
+      <!-- Текст слева-->
+      <div class="col-md-6">
+        <div class="frame2-text">
+          Жилой комплекс Русские Сезоны — это гармония архитектурных традиций и современных технологий.
+        </div>
+      </div>
+
+      <!-- Картинка справа-->
+      <div class="col-md-4 offset-md-2">
+        <img src="images/frame2-top.png" class="img-fluid frame2-img-top" alt="верхняя картинка">
+      </div>
+
+    </div>
+
+    <!-- НИЖНИЙ РЯД -->
+    <div class="row align-items-center">
+
+      <!-- Картинка слева-->
+      <div class="col-md-6">
+        <img src="images/frame2-bottom.png" class="img-fluid frame2-img-bottom" alt="нижняя картинка">
+      </div>
+
+      <!-- Текст справа  -->
+      <div class="col-md-5 offset-md-1">
+        <div class="frame2-text">
+          Расположен в престижном районе Москвы, комплекс предлагает жителям не просто квартиры, а целую Экосистему для комфортной жизни с развитой инфраструктурой, охраняемой территорией и авторским ландшафтным дизайном.
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<!-- ТРЕТИЙ ФРЕЙМ -->
+
+<section class="frame3-section" id="infrastructure">
+
+  <div class="frame3-header-full">
+    <h2 class="frame3-title-full">Инфраструктура</h2>
+  </div>
+
+  <div class="container">
+    <div class="row justify-content-center g-4">
+
+
+<!-- Сетка из трёх изображений с текстом -->
+<div class="row g-4">
+  
+  <!-- Карточка 1 -->
+  <div class="col-md-4">
+    <div class="frame3-card">
+      <img src="images/infrastructure1.png" class="img-fluid frame3-img" alt="Инфраструктура 1">
+      <p class="frame3-text mt-3">Для интеллектуального развития на территории комплекса функционирует шахматно-математический клуб, созданный при участии ведущих педагогов и мастеров спорта. Мы предлагаем системный подход к развитию логического и стратегического мышления.</p>
+    </div>
+  </div>
+
+  <!-- Карточка 2 -->
+  <div class="col-md-4">
+    <div class="frame3-card">
+      <img src="images/infrastructure2.png" class="img-fluid frame3-img" alt="Инфраструктура 2">
+      <p class="frame3-text mt-3">На территории комплекса расположено приватное финес-пространство, спроектированное высококвалифицированными специалистами, а также beauty-зона.</p>
+    </div>
+  </div>
+
+  <!-- Карточка 3 -->
+  <div class="col-md-4">
+    <div class="frame3-card">
+      <img src="images/infrastructure3.png" class="img-fluid frame3-img" alt="Инфраструктура 3">
+      <p class="frame3-text mt-3">Мы подготовили специальную игровую зону — современную детскую площадку, созданную с учетом последних стандартов безопасности и эргономики. Это пространство для движения, творчества и веселых открытий.</p>
+    </div>
+  </div>
+
+</div>
+```
+
+  </div>
+</section>
+<section class="frame4-section">
+  <div class="container">
+
+```
+<!-- Пара 1 -->
+<div class="row align-items-center mb-5">
+  <div class="col-lg-5">
+    <div class="frame4-img-wrapper">
+      <img src="images/frame4-1.png" alt="Инфраструктура 1" class="img-fluid frame4-img">
+      <div class="frame4-img-text">ОТДЕЛЬНАЯ ЛАУНЖ-ЗОНА</div>
+      <div class="frame4-img-shadow"></div>
+    </div>
+  </div>
+  <div class="col-lg-6 offset-lg-1 d-flex align-items-center">
+    <p class="frame4-text">Для резидентов и гостей мы создали отдельную лаунж-зону — приватное пространство для работы и релаксации в ожидании.</p>
+  </div>
+</div>
+
+<!-- Пара 2 -->
+<div class="row align-items-center mb-5">
+  <div class="col-lg-5">
+    <div class="frame4-img-wrapper">
+      <img src="images/frame4-2.png" alt="Инфраструктура 2" class="img-fluid frame4-img">
+      <div class="frame4-img-text">267 ПАКОВОЧНЫХ МЕСТ </div>
+      <div class="frame4-img-shadow"></div>
+    </div>
+  </div>
+  <!-- Прямоугольник с текстом справа -->
+  <div class="col-lg-6 offset-lg-1">
+    <div class="frame4-text-box">
+      Комплекс предлагает продуманную паркинг-инфраструктуру премиум-класса. Вашему авто гарантировано одно из 267 охраняемых парковочных мест.
+    </div>
+  </div>
+</div>
+
+
+<!-- Пара 3 -->
+<div class="row align-items-center mb-5">
+  <div class="col-lg-5">
+    <div class="frame4-img-wrapper">
+      <img src="images/frame4-3.png" alt="Инфраструктура 3" class="img-fluid frame4-img">
+      <div class="frame4-img-text">КОМНАТА ОТДЫХА ДЛЯ ВОДИТЕЛЕЙ</div>
+      <div class="frame4-img-shadow"></div>
+    </div>
+  </div>
+  <div class="col-lg-6 offset-lg-1 d-flex align-items-center">
+    <p class="frame4-text">Для комфорта водителей предусмотрена специальная комната отдыха. </p>
+  </div>
+</div>
+<!-- Пара 4 -->
+<div class="row align-items-start mb-5 flex-lg-row-reverse">
+  <div class="col-lg-5">
+    <div class="frame4-img-wrapper">
+      <img src="images/frame4-4.png" class="img-fluid frame4-img" alt="Инфраструктура 4">
+      <div class="frame4-img-shadow"></div>
+      <div class="frame4-img-text-wrapper">
+        <p class="frame4-img-text" >ПРИВАТНЫЕ ПЕРЕГОВОРНЫЕ</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-lg-1"></div>
+
+  <div class="col-lg-6">
+    <div class="frame4-text-box">
+      Мы обеспечиваем безупречную среду для жизни и работы. Ваши апартаменты будут поддерживаться в идеальной чистоте профессиональным клининговым сервисом, а для деловых встреч к вашим услугам приватные переговорные.
+    </div>
+  </div>
+</div>
+
+
+<!-- Пара 5 -->
+<div class="row align-items-center mb-5 flex-lg-row-reverse">
+  <div class="col-lg-5">
+    <div class="frame4-img-wrapper">
+      <img src="images/frame4-5.png" class="img-fluid frame4-img" alt="Инфраструктура 5">
+      <div class="frame4-img-shadow"></div>
+      <div class="frame4-img-text-wrapper">
+        <p class="frame4-img-text">КЛИНИНГОВАЯ КОМПАНИЯ</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Пара 6 -->
+<div class="row align-items-start mb-5 flex-lg-row-reverse">
+  <div class="col-lg-5">
+    <div class="frame4-img-wrapper">
+      <img src="images/frame4-6.png" class="img-fluid frame4-img" alt="Инфраструктура 6">
+      <div class="frame4-img-shadow"></div>
+      <div class="frame4-img-text-wrapper">
+        <p class="frame4-img-text">КОНСЬЕРЖ-СЕРВИС</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-lg-1"></div>
+  <div class="col-lg-6 d-flex align-items-start">
+    <p class="frame4-text"> Полный контроль над повседневными задачами берет на себя многозадачный консьерж-сервис, позволяя вам сосредоточиться на главном.</p>
+  </div>
+</div>
+```
+
+  </div>
+</section>
+<section class="frame5-section" id="advantages">
+  <div class="frame5-header-full">
+    <h2 class="frame5-title-full">Преимущества</h2>
+  </div>
+
+  <div class="container">
+    <div class="row frame5-wrapper">
+
+      <!-- ЛЕВАЯ ЧАСТЬ -->
+      <div class="col-lg-7">
+
+        <!-- ВЕРХНИЕ 2 БЛОКА  -->
+        <div class="row mb-4">
+          <div class="col-lg-6">
+            <div class="frame5-rect-vertical">
+              <h3>3 УРОВНЯ ОХРАНЫ</h3>
+              <p>Полный контроль и безопасность 24/7. Закрытая территория с КПП, видеонаблюдение и физическая охрана. Ваша личная крепость в центре города.</p>
+            </div>
+          </div>
+
+          
+
+          <div class="col-lg-6">
+            <div class="frame5-rect-vertical">
+              <h3>2 ГА СОБСТВЕННОЙ ТЕРРИТОРИИ</h3>
+              <p>Ваш собственный парк в центре Москвы. Благоустроенный двор для отдыха и прогулок, где нет места городской суете и шуму.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Нижний горизонтальный  -->
+        <div class="row">
+          <div class="col-12">
+            <div class="frame5-rect-horizontal">
+              <h3>РАСПОЛОЖЕНИЕ В САМОМ ЦЕНТРЕ МОСКВЫ ВСЕГО 1 КМ ОТ КРЕМЛЯ</h3>
+              <p>Исторический центр города — прямо за вашими окнами. Всего 10–15 минут неспешной прогулки отделяют вас от Красной площади. Лучшие театры, рестораны и деловая инфраструктура мира — в шаговой доступности. Вы в эпицентре столичной жизни.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ПРАВАЯ ВЕРТИКАЛЬНАЯ КОЛОНКА -->
+      <div class="col-lg-5 d-flex">
+        <div class="frame5-rect-right">
+          <img src="images/frame5-photo.png" class="frame5-img" alt="">
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+<section class="frame6-section" id="location">
+  <div class="frame6-header">
+    <h2 class="frame6-title">Расположение</h2>
+  </div>
+
+  <div class="frame6-map-wrapper">
+    <iframe 
+      src="https://yandex.ru/map-widget/v1/?um=constructor%3Adcb41359f13495e4f0cbc247378cc3d994eb4882fe53d3f2c4e6ac732966ee4d&amp;source=constructor" 
+      frameborder="0" 
+      allowfullscreen 
+      loading="lazy">
+    </iframe>
+  </div>
+</section>
+<section class="frame7-section" id="gallery">
+  <div class="gallery-container">
+    <div class="gallery-slide">
+      <img src="images/gal1.png" alt="Фото 1">
+      <img src="images/gal2.png" alt="Фото 2">
+      <img src="images/gal3.png" alt="Фото 3">
+      <img src="images/gal4.png" alt="Фото 4">
+    </div>
+  </div>
+</section>
+<section class="frame8-section" id="consultation">
+    <div class="top-strip"></div> <div class="contact-content">
+        <div class="contact-item">ТЕЛЕФОН</div>
+        <div class="contact-item">+7 495 109 91 18</div>
+        <div class="contact-item">ОФИС ПРОДАЖ:</div>
+        <div class="contact-item">Москва, ул. Б.Ордынка, 19 с9</div>
+        <div class="map-button-wrapper">
+            <a href="#location" class="map-button">ПОКАЗАТЬ НА КАРТЕ</a>
+        </div>
+        <div class="contact-item">info.russian-seasons.ru</div>
+        <div class="contact-footer">Застройщик: АО «СЗ ЭКРАН». ИНН 7705014485, КПП 770501001</div>
+        <div class="contact-footer">
+            Настоящий документ носит исключительно информационный и рекламный характер, и не является публичной офертой, определяемой положениями статьи 437 Гражданского кодекса РФ, и предназначен для предварительного ознакомления с объектом недвижимости. Визуализация объекта и планировочные решения являются ориентировочными. Готовый объект, его интерьеры и элементы отделки могут отличаться от представленных на визуализациях. Застройщик оставляет за собой право вносить изменения в проект на своё усмотрение и производить замену на альтернативные аналоги.
+            <br><br>
+            Правообладателем исключительных прав на товарный знак (знак обслуживания) «РУССКИЕ СЕЗОНЫ» является Акционерное общество «Специализированный застройщик «ЭКРАН» (ОГРН1027700419780)». Любое использование, копирование, воспроизведение или распространение товарного знака «РУССКИЕ СЕЗОНЫ» запрещено. Проектная декларация размещена на сайте нашдом.рф.
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
+
